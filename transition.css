@@ -1,0 +1,36 @@
+.sub-container{
+
+    display: none;
+    color: white;
+    font-size: 15px;
+    position:absolute;
+}
+
+.courses:hover .sub-container{
+        display: block;
+        width:150px;
+        border-top:3px solid;
+        padding-left:30px;
+        background-color:rgb(197, 210, 217);
+        color: black;
+}
+
+.courses{
+
+    display: inline-block;
+    padding-right: 40px;
+    color: white;
+    font-size: 15px;
+    position:relative;
+    transition-delay:4s;
+    transition-timing-function: ease-in;
+}
+
+.main{
+    height:50px;
+    width:100%;
+    background-color:green;
+    display:flex;
+    border-radius: 10px;
+    padding-left: 500px;  
+}
